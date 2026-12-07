@@ -22,17 +22,17 @@ Clone repo ini langsung ke folder global skills Antigravity:
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<USERNAME_GITHUB_LU>/html-motion-studio.git "$env:USERPROFILE\.gemini\config\skills\html-motion-studio"
+git clone https://github.com/kiuwuw/html-motion-studio.git "$env:USERPROFILE\.gemini\config\skills\html-motion-studio"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/<USERNAME_GITHUB_LU>/html-motion-studio.git "$HOME/.gemini/config/skills/html-motion-studio"
+git clone https://github.com/kiuwuw/html-motion-studio.git "$HOME/.gemini/config/skills/html-motion-studio"
 ```
 
 ### Opsi 2 — Pakai `npx skills` CLI (Otomatis untuk Claude Code / Cursor / Antigravity)
 ```bash
-npx skills add <USERNAME_GITHUB_LU>/html-motion-studio
+npx skills add kiuwuw/html-motion-studio
 ```
 
 ### Opsi 3 — Per-Project (Taruh di Workspace)
